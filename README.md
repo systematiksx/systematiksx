@@ -1,24 +1,31 @@
-Independent research on Solana infrastructure: RPC correctness and latency, transaction
-decoding, fee markets, indexing under rate limits.
+solana infra research. rpc, fees, indexing.
 
-Most of this starts as a question the existing tools couldn't answer.
+[rpc-replay](https://github.com/systematiksx/rpc-replay) · [solana-tx-decoder](https://github.com/systematiksx/solana-tx-decoder)
 
-**Projects**
+both unmaintained. fork them, don't open issues.
 
-- [rpc-replay](https://github.com/systematiksx/rpc-replay): record JSON-RPC traffic, replay it against candidate nodes, compare responses and latency distributions
-- [solana-tx-decoder](https://github.com/systematiksx/solana-tx-decoder): transaction breakdown without an SDK (message parsing, CPI tree, balance deltas, Anchor IDLs)
-- [solana-tx-indexer](https://github.com/systematiksx/solana-tx-indexer): resumable backfill and live tail into Postgres, with a 429-aware scheduler
-- [priority-fee-oracle](https://github.com/systematiksx/priority-fee-oracle): priority-fee percentiles per writable-account set, sampled from recent blocks
-- [epoch-clock](https://github.com/systematiksx/epoch-clock): epoch progress, ETA and leader slots, served from the edge
+pgp `9632 10E3 A912 F43A 744D  8552 646A 8CD3 9710 98B6`
 
-**Notes**
+<details><summary>key</summary>
 
-- Two RPC providers agreeing is not the same as two RPC providers being right.
-- `getRecentPrioritizationFees` mostly reports per-slot minimums. Sample blocks if you want real numbers.
-- Public endpoints forget recent signatures sooner than you'd expect.
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
 
-**Currently**
+mDMEaxbbrBYJKwYBBAHaRw8BAQdAP/SK+b1V4dcPH31EBBrimKSD6vzy8h4CVs50
+Gffk1HO0G3N4IDxzeXN0ZW1hdGlrc3hAZ21haWwuY29tPoiZBBMWCgBBFiEEljIQ
+46kS9Dp0TYVSZGqM05cQmLYFAmsW26wCGwMFCQPCZwAFCwkIBwICIgIGFQoJCAsC
+BBYCAwECHgcCF4AACgkQZGqM05cQmLahggEA7l3i7DkhpZRyx5d2dZ2llzvEKVim
+6RoN5+ZLN4o49QgBAOWyVpPZDAtE42IgK0S/aw4WVuVREB2NyTaclo94KfEKuDgE
+axbbrBIKKwYBBAGXVQEFAQEHQJjeCfYPYbqFCOzLT74y6XqnloK/bGhXvtDVnXqh
+3p17AwEIB4h+BBgWCgAmFiEEljIQ46kS9Dp0TYVSZGqM05cQmLYFAmsW26wCGwwF
+CQPCZwAACgkQZGqM05cQmLbjLgD/TreAEr666ojtSfNjDfEQot1JUkpQ5mupmM0R
+TTRiLzoA/Aw6Xff2u9toTfLmCuf8sUB585C6hpE8pAOEL3RwpxsH
+=QY5o
+-----END PGP PUBLIC KEY BLOCK-----
+```
 
-Version 1 transactions. Mainnet moved on; most tooling hasn't.
+</details>
 
-<sub>Findings are reproducible. Opinions are not financial advice.</sub>
+> Privacy is the power to selectively reveal oneself to the world.
+>
+> Eric Hughes, *A Cypherpunk's Manifesto*, 1993
