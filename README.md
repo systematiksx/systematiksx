@@ -1,6 +1,6 @@
 some stuff
 
-[rpc-replay](https://github.com/systematiksx/rpc-replay) · [solana-tx-decoder](https://github.com/systematiksx/solana-tx-decoder)
+[rpc-replay](https://github.com/systematiksx/rpc-replay) and [solana-tx-decoder](https://github.com/systematiksx/solana-tx-decoder)
 
 both unmaintained. fork them, don't open issues.
 
