@@ -1,4 +1,4 @@
-solana infra research. rpc, fees, indexing.
+some stuff
 
 [rpc-replay](https://github.com/systematiksx/rpc-replay) · [solana-tx-decoder](https://github.com/systematiksx/solana-tx-decoder)
 
